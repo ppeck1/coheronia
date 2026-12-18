@@ -1,6 +1,10 @@
 # Coheronia — Systems-Driven Survival Settlement Sandbox
 
-Dig, build, and light a side-view frontier settlement — then keep it alive as a tiny civilization sim scores your shelter, food, light, and defenses in real time and answers with settlers, raids, and storms. Visible citizens with their own ancestries, names, and stats farm, haul, repair, and **defend** the settlement, working against the same world you dig.
+Dig into the hillside, light a shelter and see who moves in. The people who settle here farm, haul supplies and defend the same ground you’re digging through.
+
+If you’re curious about the simulation, start with water. The game tracks how full each cell is and moves liquid between neighboring cells as you change the terrain.
+
+[Play in the browser](https://ppeck.me/games/coheronia/play/index.html?launch=1) · [Explore the wiki](https://ppeck.me/games/coheronia/wiki/) · [Inspect the fluid simulation](https://github.com/ppeck1/coheronia/blob/main/scripts/world/fluid_sim.gd)
 
 ![Daytime settlement with the Town Hall, torch line, and live HUD](docs/screenshots/01_settlement_day.png)
 
